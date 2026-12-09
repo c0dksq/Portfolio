@@ -77,7 +77,22 @@
         {% assign g_src = g_parts[0] | strip %}
         {% assign g_cap = g_line | remove_first: g_parts[0] | remove_first: "|" | strip %}
       {% endif %}
-      {% if g_cap.size > 0 %}
+      {% assign g_ext = g_src | split: "." | last | downcase %}
+      {% if g_ext == "pdf" %}
+        {% comment %} A PDF line shows every page image made from it: name-p01.jpg, name-p02.jpg … {% endcomment %}
+        {% assign g_prefix = g_src | prepend: "/" | remove: ".pdf" | remove: ".PDF" | append: "-p" %}
+        {% assign g_pages = site.static_files | where_exp: "f", "f.path contains g_prefix" | sort: "path" %}
+        {% for f in g_pages %}
+          {% if forloop.first and g_cap.size > 0 %}
+      <figure>
+        <img src="{{ f.path | remove_first: '/' }}" alt="{{ g_cap | strip_html | escape }}" loading="lazy">
+        <figcaption>{{ g_cap }}</figcaption>
+      </figure>
+          {% else %}
+      <img src="{{ f.path | remove_first: '/' }}" alt="{{ page.title | escape }} — page {{ forloop.index }}" loading="lazy">
+          {% endif %}
+        {% endfor %}
+      {% elsif g_cap.size > 0 %}
       <figure>
         <img src="{{ g_src }}" alt="{{ g_cap | strip_html | escape }}" loading="lazy">
         <figcaption>{{ g_cap }}</figcaption>
