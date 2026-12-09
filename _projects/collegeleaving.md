@@ -9,64 +9,53 @@
 #  (This file starts with _ so it never shows on the site.)
 # ─────────────────────────────────────────────────────────────
 
-title: Project Name
-category: Branding
+title: College Leaving Present
+category: Poster
 year: 2026
 
 # Position on the Work page (1 = first). Leave it out and the
 # project goes to the very top.
-order: 1
+order: 5
 
 # Main image (top of the page AND the card on the Work page)
-cover: image/my-project/final.jpg
+cover: image/collegeleave/GrahamLeaving copy-p01.jpg
 
 # One sentence under the title. Also used on the Work page card.
-summary: A short line summing up what this project is and who it was for.
+summary: This was a poster I was tasked to create for a governor leaving the college
 
 # The info rows on the left. Add, remove or rename any of them.
 # Year is added automatically.
 details:
-  Client: Client Name
+  Client: IOW College
   Role: Designer
-  Tools: Photoshop, Illustrator
+  Tools: Photoshop, Illustrator, Photography
 
 # Extra images, one per line starting with "- ".
 # To add a caption, put  |  after the image then type the caption.
 gallery:
-  - image/my-project/mockup.jpg
-  - image/my-project/first-version.jpg | First version: too busy, so I simplified the layout
-  - image/my-project/final.jpg | Final design
-
+  - image/collegeleave
 # OR: show every image in a folder automatically (A→Z by filename,
 # so name them 01-sketch.jpg, 02-mockup.jpg … to control the order).
 # gallery_folder: image/my-project
 
 # Not ready yet? Uncomment the next line to hide it from the site.
-# published: false
+# published: true
 ---
 
 Just type normally underneath. Leave an empty line between paragraphs. No HTML needed.
 
 ### The brief
 
-Who was it for, what did they ask for, and what were the limits (deadline, size, brand rules)?
+I was tasked with creating a design for a college governor who was leaving within the next few months.
 
 ### Research
 
-What did you look at? Other designers, artists, the brand's history, previous campaigns?
+Originally, I thought that I would struggle with this design as there wasn't much to go off for ideas-wise, until I found a similar piece that had been designed for the old headteacher, which was a hard hat and boots ( she was very close to organising the direction the new build was taking). It turns out the person I was designing a leaving gift for was also very heavily involved with the scheme. And I also found out he also really liked cricket.  
 
 ### Development
 
-What did you try, what didn't work and why, and what made you pick the final direction? This is the bit interviewers care about most.
+I started with the project by finding a hard hat and then started using our small photo studio to take some quality photographs which helped to be my base image. I then started at looking at incorporating a cricket ball into the picture however, I felt as it took to much of the main subject. I then started looking at adding a name badge onto the helmet to signify its his actual helmet, which looked amazing. I then experimented by using some of the college buildings' illustrations for the background of his poster which turned out to fit really well and ended up being my final result 
 
 ### Outcome
 
-What was the final piece, and where was it used?
-
-### Reflection
-
-What went well, what would you do differently, and what did you learn?
-
-You can use **bold**, *italics*, and [links](https://example.com). You can also drop an image in the middle of the text like this:
-
-![Describe the image](image/my-project/process.jpg)
+The final result came out a bit odd for my liking however, it was what the client requested and i feel i closely matched the brief that was handed to me.
