@@ -150,10 +150,26 @@ function closeModal() {
 }
 
 if (modal) {
+  // Close the preview when opening the full project, so "back" lands on a clean Work page
+  document.getElementById("modalLink").addEventListener("click", closeModal);
+
   document.getElementById("modalClose").addEventListener("click", closeModal);
   modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
 }
+
+/* "Back to all work" links: if you came from a page on this site, go
+   back to it (keeps your scroll position). Otherwise open the Work page. */
+document.querySelectorAll(".js-back").forEach(a => {
+  a.addEventListener("click", (e) => {
+    let fromHere = false;
+    try { fromHere = new URL(document.referrer).origin === location.origin; } catch (err) {}
+    if (fromHere && history.length > 1) {
+      e.preventDefault();
+      history.back();
+    }
+  });
+});
 
 /* Mobile nav toggle */
 const navToggle = document.getElementById("navToggle");
