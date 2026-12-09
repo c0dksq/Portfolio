@@ -11,6 +11,8 @@ details:
   Role: Creator
   Tools: Photoshop, Illustrator
 gallery:
+  - image/nhm/Zebra2.pdf | One of my original sketches for a design
+  - image/nhm/concept 3.pdf | The original Sketch for my final design
   - image/nhm/Finale_Land.jpg
   - image/nhm/Finale_Sky.jpg
   - image/nhm/Final_Ocean.jpg
@@ -19,7 +21,7 @@ gallery:
   - image/nhm/Tote_Land.jpg
 ---
 
-This was the main project in my A2 Project in which I had to plan and create an advertising campaign for the National History Museum.
+This was the main project in my A2 Project in which I had to plan and create an advertising campaign for the Natural History Museum.
 
 When starting this project, I first had to look at the history of NHM's previous logos and advertising campaigns. After this, I then started to look at different pattern artists such as "Lefty Out There" & "Minoru Onoda"
 
