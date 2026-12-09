@@ -6,14 +6,16 @@
 const SITE = {
   name: "c0d Design",
   role: "Graphic Designer",
-  tagline: "All Of My Work :smile: ",
+  tagline: "Graphic design, photography & print",
 
-  about: "I'm a 17-year-old graphic designer based in England. I currently study Graphic Design Level 3 at my local College, and I am hoping to take further and study at a university.",
+  about: "I'm a 17-year-old graphic designer based in England. I currently study Graphic Design Level 3 at my local College, and I am hoping to take further and study at a university. I've already worked on live briefs for real clients, including Isle of Wight Gin and Red Squirrel Property Shop, and my Red Squirrel poster won 1st place in the Ad-Mazing competition.",
 
   facts: [
     { label: "Based in", value: "England, UK" },
     { label: "Experience", value: "3 years" },
-    { label: "Focus", value: "Graphic Design" }
+    { label: "Focus", value: "Graphic Design" },
+    { label: "Clients", value: "Isle of Wight Gin, Red Squirrel" },
+    { label: "Award", value: "1st place, Ad-Mazing competition" }
   ],
 
   email: "contact@c0ddesign.co.uk",

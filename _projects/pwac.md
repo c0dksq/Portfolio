@@ -2,7 +2,7 @@
 title: "People Watching: Album Cover"
 category: Album Cover
 year: 2025
-order: 3
+order: 4
 cover: image/sfvf1.jpg
 summary: This was a First term College project, In which I had to create a Album Cover.
 card_text: This was part of my first-term college project, in which I created an album cover based on Sam Fender's album.

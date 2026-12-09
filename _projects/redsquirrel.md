@@ -5,7 +5,7 @@ year: 2026
 order: 2
 cover: image/redsqu/redsquirrelRGB.jpg
 summary: All the work that I've created for Red Squirrel Property Shop.
-card_text: I had the opportunity to work on and create a poster & card for my local property shop.
+card_text: My poster for my local property shop won 1st place in the Ad-Mazing competition, which led to more work with them, including their Christmas cards.
 details:
   Client: Red Squirrel Property Shop
   Role: Designer
