@@ -11,9 +11,9 @@ details:
   Role: Creator
   Tools: Photoshop, Illustrator
 gallery:
-  - image/beetle0.5.jpg
-  - image/beetleport.jpg
-  - image/beetleland.jpg
+  - image/beetle0.5.jpg | This was my base design and first version. 
+  - image/beetleport.jpg | This was my final piece in a horizontal side
+  - image/beetleland.jpg | This was my final piece in landscape
 ---
 
 I started this project as part of my A1 College Assignment, where I had the option to create a poster for either the NHS or Volkswagen.
