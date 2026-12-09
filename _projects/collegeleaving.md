@@ -33,7 +33,9 @@ details:
 # Extra images, one per line starting with "- ".
 # To add a caption, put  |  after the image then type the caption.
 gallery:
-  - image/collegeleave
+  - image/collegeleave/GrahamLeaving copy-p01.jpg | this was my final piece 
+  - image/collegeleave/Helmet-2.jpg | this was my newer photo with the name.
+  - image/collegeleave/Helmet.jpg | this was my original photos.
 # OR: show every image in a folder automatically (A→Z by filename,
 # so name them 01-sketch.jpg, 02-mockup.jpg … to control the order).
 # gallery_folder: image/my-project
