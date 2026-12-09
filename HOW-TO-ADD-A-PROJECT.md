@@ -1,31 +1,59 @@
-# How to add a project
+# How to add a project (about 5 minutes)
 
-1. **Upload the images.** On GitHub go into the `image` folder → **Add file → Upload files** →
-   drag your project folder (e.g. `my-project`) from your computer onto the page → **Commit changes**.
-2. **Add the write-up.** Go into `_projects` → **Add file → Create new file** → call it the **same name as the folder**
-   plus `.md` (e.g. `my-project.md`) → paste in `_TEMPLATE.md`, fill it in → **Commit changes**.
+Every project is **one text file** in the `_projects/` folder. The project page, the card on the Work page and the one-page view are all made from that file automatically.
 
-That's it. Every image in the folder shows on the page; the first one is the cover. Wait about a minute and refresh.
+## Before you start (on your computer)
 
-**Adding more images later:** upload them into the same folder. Nothing else to do.
+Put all the project's images into **one folder** on your computer, named like the project, e.g. `my-project`.
 
----
+- Name the main image **`cover.jpg`** (or `cover.png`). That's the big top image and the Work page card.
+- Want a set order? Start the names with numbers: `01-research.jpg`, `02-sketch.jpg`, `03-final.jpg`.
+  Otherwise they show A→Z.
+- Export as **JPG around 2000px wide**. Huge PNGs make the site slow, and GitHub won't take files over 25 MB.
 
-### Optional extras (only if you want them)
+## On GitHub (in your browser)
 
-| To… | Add this to the top section of the project file |
+1. **Upload the whole folder in one go.** On GitHub, click into the `image` folder → **Add file → Upload files** →
+   **drag the whole folder** from your computer onto the page (drag the folder itself, not the files inside it).
+   GitHub keeps the folder, so you get `image/my-project/…`. Click **Commit changes**.
+2. **Make the project file.** Open `_projects/_TEMPLATE.md` and copy everything.
+   Go back to `_projects/` → **Add file → Create new file** → name it e.g. `my-project.md` → paste.
+3. **Fill it in.** Change the title, category, year and summary, and set `folder: image/my-project`.
+   **You don't type any image names.** Every image in the folder appears automatically.
+   Then write underneath the second `---` line. Just type, with an empty line between paragraphs.
+4. **Commit changes.** Wait about a minute, then refresh the site. Done.
+
+The file name becomes the web address: `my-project.md` → `portfolio.c0ddesign.co.uk/my-project.html`.
+
+## Editing a project
+
+Open its file in `_projects/`, click the ✏️ pencil, change the text and commit.
+
+| To… | Do this |
 |---|---|
-| Pick a different cover | `cover: image/my-project/the-one-you-want.jpg` |
-| Use a folder with a different name | `folder: image/some-other-folder` |
-| Caption an image | `captions:` then on the next line, two spaces and `photo.jpg: Your caption` |
-| Set position on the Work page | `order: 1` (1 = first; no order = top) |
-| Hide it while you're still writing | `published: false` |
+| Add an image to an existing project | Upload it into that project's folder. That's it |
+| Remove an image | Delete it from the folder (open it on GitHub → ⋯ → Delete file) |
+| Change the cover | Rename the image you want to `cover.jpg`, or add `cover: image/folder/name.jpg` |
+| Put a caption under an image | Under `captions:`, add a line with two spaces, then `name.jpg: Your caption` (if the caption has a colon in it, wrap it in "quotes") |
+| Change the order of images | Rename them with numbers at the start: `01-…`, `02-…` |
+| Change the order on the Work page | Change `order:` (1 = first). No `order:` = goes to the top |
+| Hide a project while you're still writing it | Add `published: false` |
+| Add a heading in the write-up | Start a line with `### ` e.g. `### Development` |
+| Bold / italic | `**bold**`, `*italic*` |
+| Put an image in the middle of the text | `![what it shows](image/folder/name.jpg)` |
+| Turn off the "Coming Soon" card | In `_config.yml` set `show_coming_soon: false` |
 
-Images show A→Z by file name. If the order matters, name them `01…`, `02…`.
+## Things that break it (and how to fix)
 
-### If something goes wrong
+- **Image doesn't show?** File names are case-sensitive online: `Photo.JPG` ≠ `photo.jpg`. Copy the name exactly.
+- **Whole site didn't update?** Probably a typo in the top section. Check:
+  - every line is `name: value` with a space after the colon;
+  - if a title has a colon in it, wrap it in quotes: `title: "Volkswagen: Poster"`;
+  - lines under `details:` and `captions:` start with two spaces.
+  GitHub shows the error under the repo's **Actions** tab (red ✗).
 
-- **Image missing?** Names are case-sensitive online: `Photo.JPG` ≠ `photo.jpg`.
-- **Site didn't update?** Probably a typo in the top section. Each line needs a space after the colon, and titles with a colon need "quotes" (`title: "Volkswagen: Poster"`).
-  The error shows in the repo's **Actions** tab (red ✗).
-- **Hide the "Coming Soon" card:** in `_config.yml` set `show_coming_soon: false`.
+## Writing tips for uni interviews
+
+Interviewers want to see **how you think**, not just the final piece. The template's headings help with that:
+**The brief → Research → Development → Outcome → Reflection.**
+Show your sketches, rejected ideas and mockups in the gallery, and add a caption saying *why* you changed direction.
