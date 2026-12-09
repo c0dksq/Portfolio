@@ -4,18 +4,18 @@ category: Album Cover
 year: 2025
 order: 4
 cover: image/sfvf1.jpg
-summary: This was a First term College project, In which I had to create a Album Cover.
+summary: This was a first-term college project, in which I had to create an album cover.
 card_text: This was part of my first-term college project, in which I created an album cover based on Sam Fender's album.
 details:
   Purpose: College Work
   Role: Creator
   Tools: Camera, Photoshop, Illustrator
 gallery:
-  - image/ventsam.jpeg
-  - image/Screenshot 2026-12-01 at 14.20.39.jpg
-  - image/sfv2.jpg
-  - image/sfvl3.jpg
-  - image/sfvf1.jpg
+  - image/ventsam.jpeg | The Original Photo I took
+  - image/Screenshot 2026-12-01 at 14.20.39.jpg | My Illustrator working
+  - image/sfv2.jpg | One of my final designs 
+  - image/sfvl3.jpg |  One of my final designs 
+  - image/sfvf1.jpg |  My final design 
 ---
 
 I started this project as part of my A1 College assignment, in which I had to create an album cover that was true to the size of a real cover with a 300 DPI resolution.
