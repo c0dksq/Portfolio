@@ -1,7 +1,6 @@
 /* ================================================================
-   EDIT ME — this is the only file you need to touch to update
-   your name, bio, links, and projects. Everything below renders
-   automatically from this data.
+   EDIT ME — your name, bio and links live here.
+   Projects live in the _projects/ folder (one file per project).
    ================================================================ */
 
 const SITE = {
@@ -25,87 +24,9 @@ const SITE = {
   ]
 };
 
-/* Add a new project by copying one of these objects.
-   `image` can be a local path (e.g. "images/project1.jpg")
-   once you add real photos to an /images folder, or leave
-   the placeholder URL for now.
-   `link` should be the URL to the live project, case study,
-   or Behance/Dribbble post. Leave it as "#" and the "View
-   project" button will just stay hidden until you add a real one. */
-const PROJECTS = [
-  {
-    title: "Isle Of Wight Gin",
-    category: "Advertising",
-    year: "2026",
-    image: "image/IOWGIN.jpg",
-    description: "I had the opportunity to create unique bus stop designs to be used by Isle Of Wight Gin",
-    link: "iowgin.html"
-  },
-   {
-    title: "Red Squirrel Property Shop",
-    category: "Poster",
-    year: "2026",
-    image: "image/redsqu/redsquirrelRGB.jpg",
-    description: "I had the opportunity to work on and create a poster & card for my local property shop.",
-    link: "redsquirrel.html"
-  },
-  {
-    title: "People Watching: Album Cover",
-    category: "Album Cover",
-    year: "2025",
-    image: "image/sfvf1.jpg",
-    description: "This was part of my first-term college project, in which I created an album cover based on Sam Fender's album.",
-    link: "pwac.html"
-  },
-  {
-    title: "Volkswagen: Poster",
-    category: "Advertising",
-    year: "2025",
-    image: "image/beetleland.jpg",
-    description: "This was part of my first-term college project, in which I created a poster for the car brand Volkswagen*.",
-    link: "caradvert.html"
-  },
-  {
-    title: "Matchday Posters: Man City",
-    category: "Social Media",
-    year: "2026-27",
-    image: "image/matchday26/matchdaybanner.jpg",
-    description: "I have challenged myself to create a poster for every single match Manchester City Play in the 26-27 football season",
-    link: "everymatchday.html"
-  },
-  {
-    title: "Jurassic Park - Book Cover",
-    category: "Book Cover",
-    year: "2025",
-    image: "image/book/FInalllev2v2v2v2v22.jpg",
-    description: "This was the first project I completed for A1 Skills on my college course, in which I had to create a book cover that used a heavy mix of traditional and digital methods.",
-    link: "jurassicbook.html"
-  },
-  {
-    title: "National History Museum",
-    category: "Advertisement",
-    year: "2026",
-    image: "image/nhm/Final_Ocean.png",
-    description: "This was my big project as part of my A2 project at the end of the year, in which I had to create advertisement posters for the Natural History Museum*.",
-    link: "nhm.html"
-  },
-  {
-    title: "Minecraft: Photography",
-    category: "Experimentation",
-    year: "2026",
-    image: "image/mc/Artboard 18.png",
-    description: "This was a personal project inspired by the Painting's inside Minecraft",
-    link: "mciow.html"
-  },
-  {
-    title: "COMING SOON",
-    category: "...",
-    year: "...",
-    image: "image/COMINGSOON.png",
-    description: "...",
-    link: ""
-  }
-];
+/* PROJECTS now comes from projects.js, which is built automatically
+   from the files in the _projects/ folder.
+   To add a project, see HOW-TO-ADD-A-PROJECT.md */
 
 /* ================================================================
    RENDERING — you shouldn't need to edit below this line.

@@ -1,0 +1,29 @@
+# Site settings for GitHub Pages (Jekyll).
+# You normally never need to touch this file.
+# To add a project, see HOW-TO-ADD-A-PROJECT.md
+
+title: c0d Design
+
+collections:
+  projects:
+    output: true
+    permalink: /:name.html
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - README.md
+  - HOW-TO-ADD-A-PROJECT.md
+
+# Show the "COMING SOON" card at the end of the work page? (true / false)
+show_coming_soon: true
