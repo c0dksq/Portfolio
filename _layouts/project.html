@@ -39,9 +39,10 @@
     {% if page.summary %}<p class="case-sub">{{ page.summary }}</p>{% endif %}
   </section>
 
-  {% if page.cover %}
+  {% assign p = page %}{% include project-images.html %}
+  {% if pi_cover %}
   <section class="case-hero">
-    <img src="{{ page.cover }}" alt="{{ page.cover_alt | default: page.title | escape }}">
+    <img src="{{ pi_cover }}" alt="{{ page.cover_alt | default: page.title | escape }}">
   </section>
   {% endif %}
 
@@ -56,13 +57,7 @@
     </div>
   </section>
 
-  {% comment %} Gallery: listed images first, then every image in gallery_folder {% endcomment %}
-  {% assign folder_images = "" | split: "" %}
-  {% if page.gallery_folder %}
-    {% assign prefix = page.gallery_folder | prepend: "/" | append: "/" | replace: "//", "/" %}
-    {% assign folder_images = site.static_files | where_exp: "f", "f.path contains prefix" | sort: "path" %}
-  {% endif %}
-  {% if page.gallery or page.gallery_folder %}
+  {% if page.gallery or pi_folder.size > 0 %}
   <section class="case-gallery">
     {% for item in page.gallery %}
       {% if item.image %}
@@ -74,10 +69,17 @@
       <img src="{{ item }}" alt="{{ page.title | escape }} — image {{ forloop.index }}" loading="lazy">
       {% endif %}
     {% endfor %}
-    {% for f in folder_images %}
-      {% assign ext = f.extname | downcase %}
-      {% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".gif" or ext == ".webp" %}
-      <img src="{{ f.path | remove_first: '/' }}" alt="{{ page.title | escape }}" loading="lazy">
+    {% for src in pi_folder %}
+      {% assign cap = page.captions[src] | default: nil %}
+      {% assign fname = src | split: "/" | last %}
+      {% if page.captions[fname] %}{% assign cap = page.captions[fname] %}{% endif %}
+      {% if cap %}
+      <figure>
+        <img src="{{ src }}" alt="{{ cap | strip_html | escape }}" loading="lazy">
+        <figcaption>{{ cap }}</figcaption>
+      </figure>
+      {% else %}
+      <img src="{{ src }}" alt="{{ page.title | escape }}" loading="lazy">
       {% endif %}
     {% endfor %}
   </section>

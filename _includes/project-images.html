@@ -1,0 +1,29 @@
+{% comment %}
+  Works out a project's cover + folder images. Expects `p` (the project).
+  Sets: pi_cover (path) and pi_folder (list of paths, cover removed).
+  If `folder:` is set, every image in that folder is used, sorted A→Z.
+  The cover is `cover:` if given, else a file named cover.*, else the first image.
+{% endcomment %}
+{% assign pi_cover = p.cover %}
+{% assign pi_folder = "" | split: "" %}
+{% assign pi_dir = p.folder | default: p.gallery_folder %}
+{% if pi_dir %}
+  {% assign pi_prefix = pi_dir | prepend: "/" | append: "/" | replace: "//", "/" %}
+  {% assign pi_files = site.static_files | where_exp: "f", "f.path contains pi_prefix" | sort: "path" %}
+  {% assign pi_named_cover = nil %}
+  {% for f in pi_files %}
+    {% assign pi_ext = f.extname | downcase %}
+    {% if pi_ext == ".jpg" or pi_ext == ".jpeg" or pi_ext == ".png" or pi_ext == ".gif" or pi_ext == ".webp" %}
+      {% assign pi_path = f.path | remove_first: "/" %}
+      {% assign pi_start = f.name | downcase | slice: 0, 5 %}
+      {% if pi_start == "cover" and pi_named_cover == nil %}{% assign pi_named_cover = pi_path %}{% endif %}
+      {% assign pi_folder = pi_folder | push: pi_path %}
+    {% endif %}
+  {% endfor %}
+  {% unless pi_cover %}{% assign pi_cover = pi_named_cover | default: pi_folder.first %}{% endunless %}
+  {% unless p.cover_in_gallery %}
+    {% assign pi_keep = "" | split: "" %}
+    {% for x in pi_folder %}{% if x != pi_cover %}{% assign pi_keep = pi_keep | push: x %}{% endif %}{% endfor %}
+    {% assign pi_folder = pi_keep %}
+  {% endunless %}
+{% endif %}
