@@ -15,6 +15,10 @@ Every project is **one text file** in the `_projects/` folder. The project page,
 
 The file name becomes the web address: `my-project.md` → `portfolio.c0ddesign.co.uk/my-project.html`.
 
+> **Keep images small so the site stays fast:** export as **JPG**, about **2000 pixels** on the longest side
+> (Photoshop: *File → Export → Export As*, JPG, quality around 80). Aim for under 1 MB each.
+> Only use PNG if the image has a see-through background.
+
 ## Editing a project
 
 Open its file in `_projects/`, click the ✏️ pencil, change the text and commit.

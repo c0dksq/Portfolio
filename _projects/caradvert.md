@@ -11,7 +11,7 @@ details:
   Role: Creator
   Tools: Photoshop, Illustrator
 gallery:
-  - image/beetle0.5.png
+  - image/beetle0.5.jpg
   - image/beetleport.jpg
   - image/beetleland.jpg
 ---

@@ -3,7 +3,7 @@ title: National History Museum - Advertisement
 category: Advertising
 year: 2026
 order: 3
-cover: image/nhm/Final_Ocean.png
+cover: image/nhm/Final_Ocean.jpg
 summary: This was my big project as part of my A2 project at the end of the year, in which I had to create advertisement posters for the Natural History Museum.
 card_text: This was my big project as part of my A2 project at the end of the year, in which I had to create advertisement posters for the Natural History Museum*.
 details:
@@ -11,12 +11,12 @@ details:
   Role: Creator
   Tools: Photoshop, Illustrator
 gallery:
-  - image/nhm/Finale_Land.png
-  - image/nhm/Finale_Sky.png
-  - image/nhm/Final_Ocean.png
+  - image/nhm/Finale_Land.jpg
+  - image/nhm/Finale_Sky.jpg
+  - image/nhm/Final_Ocean.jpg
   - image/nhm/BillboardMockup.jpg
-  - image/nhm/FlagSKY.png
-  - image/nhm/Tote_Land.png
+  - image/nhm/FlagSKY.jpg
+  - image/nhm/Tote_Land.jpg
 ---
 
 This was the main project in my A2 Project in which I had to plan and create an advertising campaign for the National History Museum.
