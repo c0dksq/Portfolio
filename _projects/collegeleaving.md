@@ -35,6 +35,7 @@ details:
 gallery:
   - image/collegeleave/GrahamLeaving copy-p01.jpg | this was my final piece 
   - image/collegeleave/Helmet-2.jpg | this was my newer photo with the name.
+  - image/collegeleave/Screenshot 2026-12-09 at 14.36.46.png | this was a version with a cricket ball
   - image/collegeleave/Helmet.jpg | this was my original photos.
 # OR: show every image in a folder automatically (A→Z by filename,
 # so name them 01-sketch.jpg, 02-mockup.jpg … to control the order).
