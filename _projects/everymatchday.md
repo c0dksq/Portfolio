@@ -2,7 +2,7 @@
 title: "Matchday Posters: Manchester City"
 category: Social Media
 year: 2026-27
-order: 5
+order: 6
 cover: image/matchday26/matchdaybanner.jpg
 summary: I have challenged myself to create a poster for every single match Manchester City play in the 26/27 Football Season
 card_text: I have challenged myself to create a poster for every single match Manchester City Play in the 26-27 football season

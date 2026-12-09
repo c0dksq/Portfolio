@@ -2,7 +2,7 @@
 title: Jurassic Park - Book Cover
 category: Book Cover
 year: 2025
-order: 6
+order: 5
 cover: image/book/FInalllev2v2v2v2v22.jpg
 summary: This was the first project I completed for A1 Skills on my college course. In which I had to create a book cover that used a heavy mix of traditional and digital methods.
 card_text: This was the first project I completed for A1 Skills on my college course, in which I had to create a book cover that used a heavy mix of traditional and digital methods.

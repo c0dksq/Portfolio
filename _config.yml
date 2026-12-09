@@ -26,4 +26,4 @@ exclude:
   - HOW-TO-ADD-A-PROJECT.md
 
 # Show the "COMING SOON" card at the end of the work page? (true / false)
-show_coming_soon: true
+show_coming_soon: false
