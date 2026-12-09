@@ -65,13 +65,25 @@
   {% if page.gallery or page.gallery_folder %}
   <section class="case-gallery">
     {% for item in page.gallery %}
+      {% comment %} Each line is either "path" or "path | caption" (or the old image:/caption: form) {% endcomment %}
+      {% assign g_line = item %}
       {% if item.image %}
+        {% assign g_src = item.image %}{% assign g_cap = item.caption %}
+      {% else %}
+        {% if item.first %}{% comment %} a caption with ": " in it reaches here as key/value — glue it back {% endcomment %}
+          {% capture g_line %}{{ item.first[0] }}: {{ item.first[1] }}{% endcapture %}
+        {% endif %}
+        {% assign g_parts = g_line | split: "|" %}
+        {% assign g_src = g_parts[0] | strip %}
+        {% assign g_cap = g_line | remove_first: g_parts[0] | remove_first: "|" | strip %}
+      {% endif %}
+      {% if g_cap.size > 0 %}
       <figure>
-        <img src="{{ item.image }}" alt="{{ item.caption | default: page.title | strip_html | escape }}" loading="lazy">
-        {% if item.caption %}<figcaption>{{ item.caption }}</figcaption>{% endif %}
+        <img src="{{ g_src }}" alt="{{ g_cap | strip_html | escape }}" loading="lazy">
+        <figcaption>{{ g_cap }}</figcaption>
       </figure>
       {% else %}
-      <img src="{{ item }}" alt="{{ page.title | escape }} — image {{ forloop.index }}" loading="lazy">
+      <img src="{{ g_src }}" alt="{{ page.title | escape }} — image {{ forloop.index }}" loading="lazy">
       {% endif %}
     {% endfor %}
     {% for f in folder_images %}
