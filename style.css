@@ -523,7 +523,7 @@ img { max-width: 100%; display: block; }
 }
 
 /* ============================================================
-   CASE STUDY TEMPLATE PAGE (project-template.html + copies)
+   CASE STUDY PAGES (built from _projects/*.md)
    ============================================================ */
 .case-header {
   max-width: var(--max-w);
@@ -609,6 +609,43 @@ img { max-width: 100%; display: block; }
   margin: 0 0 24px;
 }
 .case-text p:last-child { margin-bottom: 0; }
+.case-text > :first-child { margin-top: 0; }
+
+/* Headings, lists and images written in a project's write-up */
+.case-text h2,
+.case-text h3 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  margin: 40px 0 12px;
+}
+.case-text ul,
+.case-text ol {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin: 0 0 24px;
+  padding-left: 1.2em;
+}
+.case-text blockquote {
+  margin: 0 0 24px;
+  padding-left: 20px;
+  border-left: 3px solid var(--accent);
+  font-size: 1.25rem;
+  color: var(--ink);
+}
+.case-text img { margin: 8px 0 24px; }
+
+.case-gallery figure { margin: 0; }
+.case-gallery figcaption {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  margin-top: 10px;
+}
 
 .case-gallery {
   max-width: var(--max-w);

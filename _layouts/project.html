@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ page.title }} — {{ site.title }}</title>
+<meta name="description" content="{{ page.summary | strip_html | escape }}">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- This page is generated automatically from _projects/{{ page.slug }}.md
+     Edit that file, not this layout. -->
+
+<header class="nav" id="nav">
+  <a href="index.html" class="nav__mark">
+    <img src="image/logo/emblem1.svg" alt="{{ site.title }}" class="nav__logo">
+  </a>
+  <nav class="nav__links">
+    <a href="work.html">Work</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <section class="case-header">
+    <a href="work.html" class="case-back">← Back to all work</a>
+    <span class="section-label">{{ page.category }} — {{ page.year }}</span>
+    <h1 class="case-title">{{ page.title }}</h1>
+    {% if page.summary %}<p class="case-sub">{{ page.summary }}</p>{% endif %}
+  </section>
+
+  {% if page.cover %}
+  <section class="case-hero">
+    <img src="{{ page.cover }}" alt="{{ page.cover_alt | default: page.title | escape }}">
+  </section>
+  {% endif %}
+
+  <section class="case-body">
+    <ul class="case-details">
+      {% for d in page.details %}<li><span>{{ d[0] }}</span><span>{{ d[1] }}</span></li>
+      {% endfor %}<li><span>Year</span><span>{{ page.year }}</span></li>
+    </ul>
+
+    <div class="case-text">
+{{ content }}
+    </div>
+  </section>
+
+  {% comment %} Gallery: listed images first, then every image in gallery_folder {% endcomment %}
+  {% assign folder_images = "" | split: "" %}
+  {% if page.gallery_folder %}
+    {% assign prefix = page.gallery_folder | prepend: "/" | append: "/" | replace: "//", "/" %}
+    {% assign folder_images = site.static_files | where_exp: "f", "f.path contains prefix" | sort: "path" %}
+  {% endif %}
+  {% if page.gallery or page.gallery_folder %}
+  <section class="case-gallery">
+    {% for item in page.gallery %}
+      {% if item.image %}
+      <figure>
+        <img src="{{ item.image }}" alt="{{ item.caption | default: page.title | strip_html | escape }}" loading="lazy">
+        {% if item.caption %}<figcaption>{{ item.caption }}</figcaption>{% endif %}
+      </figure>
+      {% else %}
+      <img src="{{ item }}" alt="{{ page.title | escape }} — image {{ forloop.index }}" loading="lazy">
+      {% endif %}
+    {% endfor %}
+    {% for f in folder_images %}
+      {% assign ext = f.extname | downcase %}
+      {% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".gif" or ext == ".webp" %}
+      <img src="{{ f.path | remove_first: '/' }}" alt="{{ page.title | escape }}" loading="lazy">
+      {% endif %}
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <section class="case-next">
+    <a href="work.html" class="hero__scroll">Back to all work ↓</a>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span id="footerName"></span>
+  <span>Built with GitHub Pages</span>
+</footer>
+
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

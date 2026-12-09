@@ -90,11 +90,12 @@
   <span>Built with GitHub Pages</span>
 </footer>
 
+<script src="projects.js"></script>
 <script src="script.js"></script>
 <script>
 /* Builds the one-page projects from your normal case-study pages.
-   It reads the PROJECTS list in script.js, opens each project's .html page,
-   and copies its content in. Add a project to PROJECTS and it appears here.
+   It reads the PROJECTS list (projects.js), opens each project's page,
+   and copies its content in. Add a file to _projects/ and it appears here.
    Each project shows its cover first; "View work" opens the rest. */
 (function () {
   var mount = document.getElementById("projectMount");
@@ -122,11 +123,9 @@
       details: Array.prototype.map.call(doc.querySelectorAll(".case-details li"), function (li) {
         return Array.prototype.map.call(li.children, function (c) { return c.textContent.trim(); });
       }).filter(function (d) { return d[1] && d[1] !== "Your role"; }),
-      paras: Array.prototype.map.call(doc.querySelectorAll(".case-text p"), function (p) {
-        return p.innerHTML.trim();
-      }).filter(Boolean),
-      gallery: Array.prototype.map.call(doc.querySelectorAll(".case-gallery img"), function (i) {
-        return i.getAttribute("src");
+      text: q(".case-text") ? q(".case-text").innerHTML.trim() : "",
+      gallery: Array.prototype.map.call(doc.querySelectorAll(".case-gallery > img, .case-gallery figure"), function (el) {
+        return el.outerHTML.replace(/ src=/, " data-src=");
       })
     };
   }
@@ -142,10 +141,8 @@
       (p.sub ? '<div class="project-sub-wrap"><p class="case-sub">' + p.sub + '</p></div>' : '') +
       '<section class="case-body"><ul class="case-details">' +
       p.details.map(function (d) { return "<li><span>" + esc(d[0]) + "</span><span>" + esc(d[1]) + "</span></li>"; }).join("") +
-      '</ul><div class="case-text">' + p.paras.map(function (t) { return "<p>" + t + "</p>"; }).join("") + '</div></section>' +
-      (p.gallery.length ? '<section class="case-gallery">' + p.gallery.map(function (g, i) {
-        return '<img data-src="' + g + '" alt="' + alt + " — image " + (i + 1) + '" loading="lazy">';
-      }).join("") + '</section>' : '') +
+      '</ul><div class="case-text">' + p.text + '</div></section>' +
+      (p.gallery.length ? '<section class="case-gallery">' + p.gallery.join("") + '</section>' : '') +
       '</div></article>';
   }
 
