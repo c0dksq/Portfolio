@@ -17,13 +17,8 @@ year: 2026
 # project goes to the very top.
 order: 1
 
-# The folder you uploaded this project's images into.
-# EVERY image in it shows on the page automatically, A→Z by name.
-#  • The cover (big top image + Work page card) is the file called
-#    cover.jpg / cover.png — or the first image if there isn't one.
-#  • To control the order, start file names with numbers:
-#    01-sketch.jpg, 02-idea.jpg, 03-final.jpg …
-folder: image/my-project
+# Main image (top of the page AND the card on the Work page)
+cover: image/my-project/final.jpg
 
 # One sentence under the title. Also used on the Work page card.
 summary: A short line summing up what this project is and who it was for.
@@ -35,11 +30,17 @@ details:
   Role: Designer
   Tools: Photoshop, Illustrator
 
-# Optional: captions under images. Just the file name, a colon, then the caption.
-# Delete this whole section if you don't want captions.
-captions:
-  01-sketch.jpg: First sketches — trying three different layouts
-  02-idea.jpg: Development — this colour palette didn't work, so I switched to…
+# Extra images. Just list them — one per line, starting with "- ".
+# Want a caption under one? Use the two-line form shown last.
+gallery:
+  - image/my-project/sketch.jpg
+  - image/my-project/mockup.jpg
+  - image: image/my-project/development.jpg
+    caption: Early development — trying out three colour palettes
+
+# OR: show every image in a folder automatically (A→Z by filename,
+# so name them 01-sketch.jpg, 02-mockup.jpg … to control the order).
+# gallery_folder: image/my-project
 
 # Not ready yet? Uncomment the next line to hide it from the site.
 # published: false
