@@ -11,10 +11,10 @@ details:
   Role: Designer
   Tools: Photoshop, Illustrator, Lino Printing
 gallery:
-  - image/book/FInalllev2v2v2v2v22.jpg
-  - image/book/Book Template.jpg
-  - image/book/IMG_4488.JPG
-  - image/book/EditedDinoBigger.png
+  - image/book/FInalllev2v2v2v2v22.jpg | The Final Cover
+  - image/book/Book Template.jpg | the template I made with the correct sizes
+  - image/book/IMG_4488.JPG | My Lino Printing
+  - image/book/EditedDinoBigger.png | Full Dino printing
 ---
 
 This was the first project I had to complete in A1 Skills. During this project, I was tasked with incorporating traditional methods with digital methods.
