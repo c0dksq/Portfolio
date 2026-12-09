@@ -30,13 +30,12 @@ details:
   Role: Designer
   Tools: Photoshop, Illustrator
 
-# Extra images. Just list them — one per line, starting with "- ".
-# Want a caption under one? Use the two-line form shown last.
+# Extra images, one per line starting with "- ".
+# To add a caption, put  |  after the image then type the caption.
 gallery:
-  - image/my-project/sketch.jpg
   - image/my-project/mockup.jpg
-  - image: image/my-project/development.jpg
-    caption: Early development — trying out three colour palettes
+  - image/my-project/first-version.jpg | First version: too busy, so I simplified the layout
+  - image/my-project/final.jpg | Final design
 
 # OR: show every image in a folder automatically (A→Z by filename,
 # so name them 01-sketch.jpg, 02-mockup.jpg … to control the order).

@@ -645,6 +645,7 @@ img { max-width: 100%; display: block; }
   font-size: 0.8rem;
   color: var(--ink-soft);
   margin-top: 10px;
+  text-align: center;
 }
 
 .case-gallery {
