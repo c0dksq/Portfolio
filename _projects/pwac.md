@@ -12,7 +12,7 @@ details:
   Tools: Camera, Photoshop, Illustrator
 gallery:
   - image/ventsam.jpeg
-  - image/Screenshot 2026-12-01 at 14.20.39.png
+  - image/Screenshot 2026-12-01 at 14.20.39.jpg
   - image/sfv2.jpg
   - image/sfvl3.jpg
   - image/sfvf1.jpg

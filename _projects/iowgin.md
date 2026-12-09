@@ -11,8 +11,8 @@ details:
   Role: Designer
   Tools: Photoshop, Illustrator
 gallery:
-  - image/BUSMOCKUPV3.png
-  - image/GinIdea1.png
+  - image/BUSMOCKUPV3.jpg
+  - image/GinIdea1.jpg
   - image/ginrevisit/progress.jpg
   - image/ginrevisit/Artboard 0.jpg
   - image/ginrevisit/Artboard 1.jpg

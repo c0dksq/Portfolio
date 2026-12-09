@@ -3,7 +3,7 @@ title: "Minecraft: Photography"
 category: Experimentation
 year: 2026
 order: 8
-cover: image/mc/Artboard 18.png
+cover: image/mc/Artboard 18.jpg
 summary: This was a personal project inspired by the Painting's inside of Minecraft
 card_text: This was a personal project inspired by the Painting's inside Minecraft
 details:
@@ -11,16 +11,16 @@ details:
   Role: Creator
   Tools: Lightroom, Illustrator, Canon EOS R50
 gallery:
-  - image/mc/Artboard 2.png
-  - image/mc/Artboard 3.png
-  - image/mc/Artboard 4.png
+  - image/mc/Artboard 2.jpg
+  - image/mc/Artboard 3.jpg
+  - image/mc/Artboard 4.jpg
   - image/mc/Artboard 5.png
   - image/mc/Artboard 6.png
-  - image/mc/Artboard 7.png
-  - image/mc/Artboard 8.png
-  - image/mc/Artboard 9.png
-  - image/mc/Artboard 10.png
-  - image/mc/Artboard 11.png
+  - image/mc/Artboard 7.jpg
+  - image/mc/Artboard 8.jpg
+  - image/mc/Artboard 9.jpg
+  - image/mc/Artboard 10.jpg
+  - image/mc/Artboard 11.jpg
   - image/mc/Artboard 12.png
   - image/mc/Artboard 13.png
 ---

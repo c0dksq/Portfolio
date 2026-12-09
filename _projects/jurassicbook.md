@@ -12,7 +12,7 @@ details:
   Tools: Photoshop, Illustrator, Lino Printing
 gallery:
   - image/book/FInalllev2v2v2v2v22.jpg
-  - image/book/Book Template.png
+  - image/book/Book Template.jpg
   - image/book/IMG_4488.JPG
   - image/book/EditedDinoBigger.png
 ---

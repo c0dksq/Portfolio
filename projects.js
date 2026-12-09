@@ -15,7 +15,7 @@ const PROJECTS = [
     title: "COMING SOON",
     category: "...",
     year: "...",
-    image: "image/COMINGSOON.png",
+    image: "image/COMINGSOON.jpg",
     description: "...",
     link: ""
   }
