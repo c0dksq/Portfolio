@@ -14,6 +14,10 @@ gallery:
   - image/BUSMOCKUPV3.jpg | A Fake Bus Stop Mockup I created
   - image/GinIdea1.jpg | One of my original ideas
   - image/ginrevisit/progress.jpg | Photo that was taken while developing 
+  - image/ginrevisit/studio-mocha-1.jpg | Studio photo of the bottle
+  - image/ginrevisit/studio-mocha-2.jpg | Studio photo of the bottle
+  - image/ginrevisit/studio-navy.jpg | Studio photo of the bottle
+  - image/ginrevisit/studio-pair.jpg | Studio photo of the bottles
   - image/ginrevisit/Artboard 0.jpg | One of my final designs for the rum
   - image/ginrevisit/Artboard 1.jpg | One of my final designs for the rum
   - image/ginrevisit/Artboard 2.jpg | One of my final designs for the rum

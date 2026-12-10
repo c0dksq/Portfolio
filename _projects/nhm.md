@@ -1,5 +1,5 @@
 ---
-title: National History Museum - Advertisement
+title: Natural History Museum - Advertisement
 category: Advertising
 year: 2026
 order: 3
@@ -11,14 +11,20 @@ details:
   Role: Creator
   Tools: Photoshop, Illustrator
 gallery:
-  - image/nhm/Zebra2.pdf | One of my original sketches for a design
-  - image/nhm/concept 3.pdf | The original Sketch for my final design
+  - image/nhm/Zebra2-p01.jpg | One of my original sketches for a design
+  - image/nhm/concept 3-p01.jpg | The original Sketch for my final design
   - image/nhm/Finale_Land.jpg
   - image/nhm/Finale_Sky.jpg
   - image/nhm/Final_Ocean.jpg
   - image/nhm/BillboardMockup.jpg
+  - image/nhm/BillboardMockup2.jpg
+  - image/nhm/PosterHanging.jpg
   - image/nhm/FlagSKY.jpg
+  - image/nhm/FlagOcean.jpg
   - image/nhm/Tote_Land.jpg
+  - image/nhm/Tote_Ocean.jpg
+  - image/nhm/Tote_Sky.jpg
+  - image/nhm/Website.jpg | Website mockup
 ---
 
 This was the main project in my A2 Project in which I had to plan and create an advertising campaign for the Natural History Museum.

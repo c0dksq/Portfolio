@@ -1,51 +1,21 @@
 ---
-# ─────────────────────────────────────────────────────────────
-#  NEW PROJECT TEMPLATE
-#  1. Copy this file, rename it e.g.  my-project.md
-#     (lowercase, hyphens, no spaces). The name becomes the
-#     web address:  my-project.md  →  /my-project.html
-#  2. Fill in the bits below + write underneath the --- line.
-#  3. Commit. The site updates itself in about a minute.
-#  (This file starts with _ so it never shows on the site.)
-# ─────────────────────────────────────────────────────────────
-
 title: College Leaving Present
 category: Poster
 year: 2026
-
-# Position on the Work page (1 = first). Leave it out and the
-# project goes to the very top.
 order: 5
-
-# Main image (top of the page AND the card on the Work page)
 cover: image/collegeleave/GrahamLeaving copy-p01.jpg
-
-# One sentence under the title. Also used on the Work page card.
 summary: This was a poster I was tasked to create for a governor leaving the college
-
-# The info rows on the left. Add, remove or rename any of them.
-# Year is added automatically.
 details:
   Client: IOW College
   Role: Designer
   Tools: Photoshop, Illustrator, Photography
-
-# Extra images, one per line starting with "- ".
-# To add a caption, put  |  after the image then type the caption.
 gallery:
   - image/collegeleave/GrahamLeaving copy-p01.jpg | this was my final piece 
   - image/collegeleave/Helmet-2.jpg | this was my newer photo with the name.
   - image/collegeleave/Screenshot 2026-12-09 at 14.36.46.png | this was a version with a cricket ball
   - image/collegeleave/Helmet.jpg | this was my original photos.
-# OR: show every image in a folder automatically (A→Z by filename,
-# so name them 01-sketch.jpg, 02-mockup.jpg … to control the order).
-# gallery_folder: image/my-project
 
-# Not ready yet? Uncomment the next line to hide it from the site.
-# published: true
 ---
-
-Just type normally underneath. Leave an empty line between paragraphs. No HTML needed.
 
 ### The brief
 
