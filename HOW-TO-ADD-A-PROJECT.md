@@ -27,6 +27,7 @@ Open its file in `_projects/`, click the ✏️ pencil, change the text and comm
 |---|---|
 | Add an image to an existing project | Upload it, then add a line `  - image/folder/name.jpg` under `gallery:` |
 | Put a caption under an image | Add ` \| ` and the caption to the end of the image line: `  - image/folder/name.jpg \| Your caption` |
+| Caption an image when you used `gallery_folder:` | Add `captions:` and under it lines like `  - file-name.jpg \| Your caption` (just the file name, not the folder) |
 | Show every image in a folder without listing them | `gallery_folder: image/my-project` (sorted A→Z, so name files `01-…`, `02-…`) |
 | Change the order on the Work page | Change `order:` (1 = first). No `order:` = goes to the top |
 | Hide a project while you're still writing it | Add `published: false` |

@@ -104,7 +104,25 @@
     {% for f in folder_images %}
       {% assign ext = f.extname | downcase %}
       {% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".gif" or ext == ".webp" %}
+      {% comment %} Caption from the `captions:` list: "file-name.jpg | caption", matched by file name {% endcomment %}
+      {% assign f_cap = "" %}
+      {% for c in page.captions %}
+        {% assign c_line = c %}
+        {% if c.first %}{% capture c_line %}{{ c.first[0] }}: {{ c.first[1] }}{% endcapture %}{% endif %}
+        {% assign c_parts = c_line | split: "|" %}
+        {% assign c_name = c_parts[0] | strip %}
+        {% if c_name == f.name %}
+          {% assign f_cap = c_line | remove_first: c_parts[0] | remove_first: "|" | strip %}
+        {% endif %}
+      {% endfor %}
+      {% if f_cap.size > 0 %}
+      <figure>
+        <img src="{{ f.path | remove_first: '/' }}" alt="{{ f_cap | strip_html | escape }}" loading="lazy">
+        <figcaption>{{ f_cap }}</figcaption>
+      </figure>
+      {% else %}
       <img src="{{ f.path | remove_first: '/' }}" alt="{{ page.title | escape }}" loading="lazy">
+      {% endif %}
       {% endif %}
     {% endfor %}
   </section>
