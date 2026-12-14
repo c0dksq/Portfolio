@@ -40,6 +40,11 @@ gallery:
 # OR: show every image in a folder automatically (A→Z by filename,
 # so name them 01-sketch.jpg, 02-mockup.jpg … to control the order).
 # gallery_folder: image/my-project
+#
+# Captions for folder images: the file name, then  |  then the caption.
+# captions:
+#   - 01-ideas.png | My first logo ideas
+#   - 03-menu.jpg | The menu mockup
 
 # Not ready yet? Uncomment the next line to hide it from the site.
 # published: false
