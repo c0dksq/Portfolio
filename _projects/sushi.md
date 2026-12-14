@@ -10,6 +10,8 @@ details:
   Role: Designer
   Tools: Illustrator, Photoshop
 gallery_folder: image/sushi
+captions:
+- 01-ideas.png | Original Logo Ideas
 ---
 In My First Project back at college, I was tasked with creating theoretical branding for a sushi restaurant in which I had to plan out and expand on an idea for a restaurant.
 
