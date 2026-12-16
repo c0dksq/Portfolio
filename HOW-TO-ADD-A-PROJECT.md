@@ -27,6 +27,7 @@ Open its file in `_projects/`, click the ✏️ pencil, change the text and comm
 |---|---|
 | Add an image to an existing project | Upload it, then add a line `  - image/folder/name.jpg` under `gallery:` |
 | Put a caption under an image | Add ` \| ` and the caption to the end of the image line: `  - image/folder/name.jpg \| Your caption` |
+| Add a YouTube video | Paste the YouTube link as a gallery line: `  - https://youtu.be/abc123` (add ` \| caption` if you like). Shorts links work too |
 | Caption an image when you used `gallery_folder:` | Add `captions:` and under it lines like `  - file-name.jpg \| Your caption` (just the file name, not the folder) |
 | Show every image in a folder without listing them | `gallery_folder: image/my-project` (sorted A→Z, so name files `01-…`, `02-…`) |
 | Change the order on the Work page | Change `order:` (1 = first). No `order:` = goes to the top |

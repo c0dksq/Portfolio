@@ -78,7 +78,25 @@
         {% assign g_cap = g_line | remove_first: g_parts[0] | remove_first: "|" | strip %}
       {% endif %}
       {% assign g_ext = g_src | split: "." | last | downcase %}
-      {% if g_ext == "pdf" %}
+      {% assign g_yt = "" %}{% assign g_short = false %}
+      {% if g_src contains "youtu.be/" %}
+        {% assign g_yt = g_src | split: "youtu.be/" | last | split: "?" | first %}
+      {% elsif g_src contains "youtube.com/shorts/" %}
+        {% assign g_yt = g_src | split: "shorts/" | last | split: "?" | first %}{% assign g_short = true %}
+      {% elsif g_src contains "youtube.com/embed/" %}
+        {% assign g_yt = g_src | split: "embed/" | last | split: "?" | first %}
+      {% elsif g_src contains "youtube.com/" and g_src contains "v=" %}
+        {% assign g_yt = g_src | split: "v=" | last | split: "&" | first %}
+      {% endif %}
+      {% if g_yt.size > 0 %}
+        {% comment %} A YouTube link becomes an embedded video {% endcomment %}
+      <figure class="case-video{% if g_short %} case-video--short{% endif %}">
+        <div class="case-video__frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/{{ g_yt | strip }}" title="{{ g_cap | default: page.title | strip_html | escape }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        {% if g_cap.size > 0 %}<figcaption>{{ g_cap }}</figcaption>{% endif %}
+      </figure>
+      {% elsif g_ext == "pdf" %}
         {% comment %} A PDF line shows every page image made from it: name-p01.jpg, name-p02.jpg … {% endcomment %}
         {% assign g_prefix = g_src | prepend: "/" | remove: ".pdf" | remove: ".PDF" | append: "-p" %}
         {% assign g_pages = site.static_files | where_exp: "f", "f.path contains g_prefix" | sort: "path" %}

@@ -33,6 +33,8 @@ details:
 # Extra images, one per line starting with "- ".
 # To add a caption, put  |  after the image then type the caption.
 gallery:
+  # A YouTube link works here too and shows as a video:
+  # - https://youtu.be/abc123 | My process video
   - image/my-project/mockup.jpg
   - image/my-project/first-version.jpg | First version: too busy, so I simplified the layout
   - image/my-project/final.jpg | Final design
