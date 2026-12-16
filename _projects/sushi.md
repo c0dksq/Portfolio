@@ -2,7 +2,7 @@
 title: "Roll With It: Sushi Branding"
 category: Branding
 year: 2026
-order: 9
+order: 6
 cover: image/sushi/06-signage.jpg
 summary: A brand identity for a sushi restaurant called Roll With It, shown across signage, a shop front, a menu, coasters, and an apron.
 details:

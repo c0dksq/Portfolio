@@ -2,7 +2,7 @@
 title: College Leaving Present
 category: Poster
 year: 2026
-order: 5
+order: 16
 cover: image/collegeleave/GrahamLeaving copy-p01.jpg
 summary: This was a poster I was tasked to create for a governor leaving the college
 details:
