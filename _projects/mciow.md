@@ -27,6 +27,6 @@ gallery:
 
 This project started as a simple experiment by cutting down the resolution of my photography, which inspired me to turn the pictures into the style of paintings from Minecraft.
 
-With all off my pictures I editted all of them inside of lightroom in which allowed me to adjust exposure in different areas which then once pixelated helped show of the detail for each style.
+With all of my pictures I edited all of them inside of Lightroom in which allowed me to adjust exposure in different areas which then once pixelated helped show off the detail for each style.
 
 With all of my photos in hand I then started making a layout to create a before and after for each one in which I was then able to upload to my social media's to show off the work.

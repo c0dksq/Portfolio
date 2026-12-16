@@ -13,11 +13,11 @@ gallery_folder: image/ogah
 gallery:
   - https://youtu.be/pY93PljT8RY | One of The Video's
 ---
-I started this project as me and my friends recently started a 6 aside football team and after looking across the league i noticed that starting a social media for your team was a very popular thing to do, however anyone else in the lewgue had all used AI slop to create thier team branding and anything else related in which led to me to start creating my own version not using AI.
+I started this project as me and my friends recently started a 6 aside football team and after looking across the league I noticed that starting a social media for your team was a very popular thing to do, however anyone else in the league had all used AI slop to create their team branding and anything else related in which led to me to start creating my own version not using AI.
 
-When I started I didnt have any regerence photos of any resources available since we hadnt played a match yet so i started ar looking at using a back of a shirt with eveyrones name on the back, i used a mix of illustrator to create the shirt and also photoshop to use layer masks to adjust the lighting on the shirt and any other details.
+When I started I didn't have any reference photos of any resources available since we hadn't played a match yet so I started looking at using a back of a shirt with everyone's name on the back, I used a mix of illustrator to create the shirt and also photoshop to use layer masks to adjust the lighting on the shirt and any other details.
 
-Once I finally got a copy of the shirt I started working on different photograohy based in my bedroom with minimal yellow light, these photos came out brilliant as the yellow shirt really shone and stood out from the white football boots. 
+Once I finally got a copy of the shirt I started working on different photography based in my bedroom with minimal yellow light, these photos came out brilliant as the yellow shirt really shone and stood out from the white football boots. 
 
 Whilst I was also creating the matchday photos I also decided I would challenge myself by creating a video documentary to show off to everyone how awful we are at football, this has gone down really well and has helped us stand out from other teams.
 

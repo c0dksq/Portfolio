@@ -4,7 +4,7 @@ category: Advertising
 year: 2025
 order: 5
 cover: image/beetleland.jpg
-summary: This was a first-term college project in which I created a poster for volkwagen
+summary: This was a first-term college project in which I created a poster for Volkswagen
 card_text: This was part of my first-term college project, in which I created a poster for the car brand Volkswagen*.
 details:
   Purpose: College
