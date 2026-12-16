@@ -150,7 +150,8 @@
     var btn = article.querySelector(".project-toggle");
     var panel = article.querySelector(".project-panel");
     if (open) {
-      Array.prototype.forEach.call(panel.querySelectorAll("img[data-src]"), function (img) {
+      // Load the project's images AND videos only when it's opened
+      Array.prototype.forEach.call(panel.querySelectorAll("img[data-src], iframe[data-src]"), function (img) {
         img.src = img.getAttribute("data-src");
         img.removeAttribute("data-src");
       });
