@@ -10,6 +10,8 @@ details:
   Role: Designer, Photographer
   Tools: Photoshop, Illustrator, Camera
 gallery_folder: image/ogah
+gallery:
+  - https://youtu.be/pY93PljT8RY | One of The Video's
 ---
 I started this project as me and my friends recently started a 6 aside football team and after looking across the league i noticed that starting a social media for your team was a very popular thing to do, however anyone else in the lewgue had all used AI slop to create thier team branding and anything else related in which led to me to start creating my own version not using AI.
 
