@@ -2,7 +2,7 @@
 title: "Minecraft: Photography"
 category: Experimentation
 year: 2026
-order: 8
+order: 9
 cover: image/mc/Artboard 18.jpg
 summary: This was a personal project inspired by the Painting's inside of Minecraft
 card_text: This was a personal project inspired by the Painting's inside Minecraft

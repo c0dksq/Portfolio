@@ -2,7 +2,7 @@
 title: "Football Graphics: Matchday Posters & Player Designs"
 category: Sports Design
 year: 2026-27
-order: 6
+order: 8
 cover: image/matchday26/matchdaybanner.jpg
 summary: My challenge to create a poster for every match Manchester City play in the 26/27 season, alongside player posters, matchday graphics and trading card designs.
 card_text: A poster for every Man City match in the 26/27 season, plus player graphics and trading card designs.
