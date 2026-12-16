@@ -9,9 +9,5 @@ details:
   Purpose: College (B1)
   Role: Designer
   Tools: Photoshop, Illustrator
-gallery:
-  - image/cv/01-layout-sketch-1.jpg | Layout idea
-  - image/cv/02-layout-sketch-2.jpg | Layout idea
-  - image/cv/03-creative-cv.jpg | Final CV
-  - image/cv/04-manifesto.jpg | My manifesto
+gallery_folder: image/cv
 ---
