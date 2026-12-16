@@ -18,6 +18,6 @@ These are 3 different pieces I've created for the college in relation to my furt
 
 The first piece was a Christmas card to be sent out to governors and anyone else close to the college, this piece was selected as 2nd choice from the year before so this year I changed a few things, which involved moving the baubles and adding a shadow to them to help add some depth. I also changed the text to seem more recent and added the college logo onto the design. 
 
-The other two posters where two posters which were to go in my further skills. The first one was a redesign of my college lanyard that I had changed to help encourage people across the college to wear their lanyard.
+The other two posters were two posters which were to go in my further skills. The first one was a redesign of my college lanyard that I had changed to help encourage people across the college to wear their lanyard.
 
 The other one was a poster based on a lesson we had about consent, this poster takes on the advert/information that replaces the word consent with tea.

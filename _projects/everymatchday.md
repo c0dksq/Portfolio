@@ -49,7 +49,7 @@ At the start of the 2026/27 Football Season, I challenged myself to create poste
 
 For each poster, I am trying to use as many different styles as I can, as I don't want them looking too similar to each other.
 
-Poster's Completed - 17/68* ( * = as they could be knocked out of any competitions )
+Posters Completed - 17/68* ( * = as they could be knocked out of any competitions )
 
 ### Player Graphics & Trading Cards
 
